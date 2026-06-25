@@ -1,0 +1,58 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mediasoup-worker
+  namespace: gtalk
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: mediasoup-worker
+  template:
+    metadata:
+      labels:
+        app: mediasoup-worker
+    spec:
+      # hostNetwork: true
+      # dnsPolicy: ClusterFirstWithHostNet
+      containers:
+      - name: mediasoup-worker
+        image: gtalk-core:v1
+        imagePullPolicy: Never
+
+        ports:
+        - containerPort: 4444
+          protocol: TCP
+          name: signaling
+        - containerPort: 40020
+          protocol: UDP
+        # Add a few more if you want, but don't list hundreds
+
+        envFrom:
+        - configMapRef:
+            name: worker-config
+        - secretRef:
+            name: gtalk-secret
+
+        env:
+        - name: NODE_NAME
+          valueFrom:
+            fieldRef:
+              fieldPath: spec.nodeName
+        - name: POD_IP
+          valueFrom:
+            fieldRef:
+              fieldPath: status.podIP
+        # Override critical values directly (safer)
+        - name: MEDIASOUP_ANNOUNCED_IP
+          value: "0.0.0.0"
+        - name: PROTOO_LISTEN_PORT
+          value: "4444"
+        resources:
+          requests:
+            cpu: "1000m"
+            memory: "1Gi"
+
+          limits:
+            cpu: "4000m"
+            memory: "4Gi"

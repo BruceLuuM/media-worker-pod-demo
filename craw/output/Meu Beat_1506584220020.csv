@@ -1,0 +1,13 @@
+﻿0,1,2
+At the,COMMANDS,FUNCTIONS
+1,ON,To  register the MeuBeat service.
+2,PIN,To  get the PIN for Web
+3,B  <Song Code> C <Song Code>,To  download a song.
+4,B  <Song Code> <receiver>,To  send music to another Movitel subscriber.
+4,C  <Song Code> <receiver>,To  send music to another Movitel subscriber.
+5,NEW,For  list of top 5 new songs of the week.
+6,TOP,To  get list of top 5 most downloaded songs.
+7,ALL,To  get list of songs in your album.
+8,RM  <Song Code>,To  delete a song from your album.
+9,CF  <Song Code>,To  set music as default.
+10,HELP,For  more information.

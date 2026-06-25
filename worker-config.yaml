@@ -1,0 +1,29 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: worker-config
+  namespace: gtalk
+data:
+  DOMAIN: "localhost"
+  UWS_SSL_KEY: "/app/certs/privkey.pem"
+  UWS_SSL_CERT: "/app/certs/fullchain.pem"
+  JWT_PUBLIC_KEY_FILE: "/app/certs/jwt_pub.pem"
+  PROTOO_LISTEN_PORT: "4444"
+  MEDIASOUP_LISTEN_IP: "0.0.0.0"
+  MEDIASOUP_ANNOUNCED_IP: "0.0.0.0"     # ← MUST be node IP, not 0.0.0.0
+  MEDIASOUP_MIN_PORT: "40020"
+  MEDIASOUP_MAX_PORT: "41000"                # ← Narrow the range! (very important)
+  MEDIASOUP_LISTEN_PORT: "40000"              # ← Change to 4443 for signaling
+  
+  NODE_ENV: "minh"
+  MACHINE_CPU_THRESHOLD: "0.80"
+  MACHINE_MEM_THRESHOLD: "0.85"
+
+  BROKERS: "kafka.messaging.svc.cluster.local:9092"
+  REDIS_URL: "redis://host.docker.internal:6379"
+  PTT_HOST: "host.docker.internal"
+  PTT_PORT: "3306"
+  PTT_USER: "root"
+  PTT_PASSWORD: "root"
+  PTT_DATABASE: "ptt"
+  ENV: "local"

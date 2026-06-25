@@ -1,0 +1,90 @@
+﻿0,1,2,3,4
+Kinds,Entry Cost (MT),Validity,MB,Tariff charge after finished benefit
+Kinds,Entry Cost (MT),Validity,MB,Unit Price (MT/MB)
+Facebook+Whatsapp+Instagram+Youtube+Tiktok,5,1D,167,0.055
+Facebook+Whatsapp+Instagram+Youtube+Tiktok,10,1D,333,0.055
+Facebook+Whatsapp+Instagram+Youtube+Tiktok,15,1D,499,0.055
+Facebook+Whatsapp+Instagram+Youtube+Tiktok,30,7D,997,0.055
+Facebook+Whatsapp+Instagram+Youtube+Tiktok,50,7D,1662,0.055
+Facebook+Whatsapp+Instagram+Youtube+Tiktok,10,30D,333,0.055
+Facebook+Whatsapp+Instagram+Youtube+Tiktok,15,30D,499,0.055
+Facebook+Whatsapp+Instagram+Youtube+Tiktok,50,30D,1662,0.055
+Facebook+Whatsapp+Instagram,5,1D,167,0.055
+Facebook+Whatsapp+Instagram,10,1D,333,0.055
+Facebook+Whatsapp+Instagram,15,1D,499,0.055
+Facebook+Whatsapp+Instagram,30,7D,997,0.055
+Facebook+Whatsapp+Instagram,50,7D,1662,0.055
+Facebook+Whatsapp+Instagram,10,30D,333,0.055
+Facebook+Whatsapp+Instagram,15,30D,499,0.055
+Facebook+Whatsapp+Instagram,50,30D,1662,0.055
+Facebook+Whatsapp,5,1D,167,0.055
+Facebook+Whatsapp,10,1D,333,0.055
+Facebook+Whatsapp,15,1D,499,0.055
+Facebook+Whatsapp,30,7D,997,0.055
+Facebook+Whatsapp,50,7D,1662,0.055
+Facebook+Whatsapp,10,30D,333,0.055
+Facebook+Whatsapp,15,30D,499,0.055
+Facebook+Whatsapp,50,30D,1662,0.055
+Whatsapp + Youtube,5,1D,167,0.055
+Whatsapp + Youtube,10,1D,333,0.055
+Whatsapp + Youtube,15,1D,499,0.055
+Whatsapp + Youtube,30,7D,997,0.055
+Whatsapp + Youtube,50,7D,1662,0.055
+Whatsapp + Youtube,10,30D,333,0.055
+Whatsapp + Youtube,15,30D,499,0.055
+Whatsapp + Youtube,50,30D,1662,0.055
+Youtube,5,1D,167,0.055
+Youtube,15,1D,499,0.055
+Youtube,30,7D,997,0.055
+Youtube,50,7D,1662,0.055
+Youtube,10,1D,333,0.055
+Youtube,10,30D,333,0.055
+Youtube,200,30D,6645,0.055
+Whatsapp,5,1D,167,0.055
+Whatsapp,15,1D,499,0.055
+Whatsapp,30,7D,997,0.055
+Whatsapp,10,30D,333,0.055
+Whatsapp,10,1D,333,0.055
+Facebook,5,1D,167,0.055
+Facebook,10,30D,333,0.055
+Facebook,30,7D,997,0.055
+Facebook,200,30D,6645,0.055
+Instagram,5,1D,167,0.055
+Instagram,10,1D,333,0.055
+Instagram,10,30D,333,0.055
+Tiktok,5,1D,167,0.055
+Tiktok,10,1D,333,0.055
+Tiktok,15,1D,499,0.055
+Tiktok,20,1D,665,0.055
+Tiktok,50,7D,1662,0.055
+Tiktok,100,7D,3323,0.055
+Tiktok,200,30D,6645,0.055
+Facebook+Whatsapp+Instagram+Youtube+Tiktok,10,infinite,159,0.06
+Facebook+Whatsapp+Instagram+Youtube+Tiktok,15,infinite,239,0.06
+Facebook+Whatsapp+Instagram+Youtube+Tiktok,50,infinite,794,0.06
+Facebook+Whatsapp+Instagram,10,infinite,159,0.06
+Facebook+Whatsapp+Instagram,15,infinite,239,0.06
+Facebook+Whatsapp+Instagram,50,infinite,794,0.06
+Facebook+Whatsapp,10,infinite,159,0.06
+Facebook+Whatsapp,15,infinite,239,0.06
+Facebook+Whatsapp,50,infinite,794,0.06
+Whatsapp + Youtube,10,infinite,159,0.06
+Whatsapp + Youtube,15,infinite,239,0.06
+Whatsapp + Youtube,50,infinite,794,0.06
+Youtube,15,infinite,239,0.06
+Youtube,20,infinite,318,0.06
+Youtube,50,infinite,794,0.06
+Youtube,10,infinite,159,0.06
+Whatsapp,5,infinite,80,0.06
+Whatsapp,10,infinite,159,0.06
+Whatsapp,20,infinite,318,0.06
+Whatsapp,50,infinite,794,0.06
+Facebook,5,infinite,80,0.06
+Facebook,10,infinite,159,0.06
+Facebook,50,infinite,794,0.06
+Instagram,10,infinite,159,0.06
+Instagram,50,infinite,794,0.06
+Instagram,100,infinite,1588,0.06
+Tiktok,10,infinite,159,0.06
+Tiktok,50,infinite,794,0.06
+Tiktok,100,infinite,1588,0.06

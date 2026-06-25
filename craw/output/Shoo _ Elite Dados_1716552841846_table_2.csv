@@ -1,0 +1,18 @@
+﻿0,1,2,3,4,5,6
+2. Data + SMS International + Mins International + Data Roaming,2. Data + SMS International + Mins International + Data Roaming,2. Data + SMS International + Mins International + Data Roaming,2. Data + SMS International + Mins International + Data Roaming,2. Data + SMS International + Mins International + Data Roaming,2. Data + SMS International + Mins International + Data Roaming,2. Data + SMS International + Mins International + Data Roaming
+Entry Cost (MT),Validity,MB,Inter SMS,Tariff charge after finished benefit,Tariff charge after finished benefit,Tariff charge after finished benefit
+Entry Cost (MT),Validity,MB,Inter SMS,Inter Voice (MIN),Data Roaimng (MB),Unit Price (MT/MB)
+40,1D,1372,2,0,0,0.05
+50,1D,1715,2,0,0,0.05
+70,1D,2401,2,0,0,0.05
+100,1D,3430,2,0,0,0.05
+200,7D,6859,5,4,25,0.05
+300,7D,10289,5,7,30,0.05
+500,30D,17147,5,16,36,0.05
+1000,30D,34294,10,34,96,0.05
+1500,30D,51441,20,52,160,0.05
+2000,30D,68588,30,70,200,0.05
+2500,30D,85734,30,95,700,0.05
+4000,30D,137175,30,160,1500,0.05
+6000,30D,205762,30,220,2500,0.05
+8000,30D,274349,30,300,3000,0.05

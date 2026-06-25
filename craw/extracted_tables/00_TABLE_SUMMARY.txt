@@ -1,0 +1,24 @@
+============================================================
+EXTRACTED TABLES SUMMARY
+============================================================
+
+
+📊 Table_1_All_Networks.csv
+   Data rows: 116
+   Description: 1. Chamadas Todas Redes + Dados + SMS Todas Redes
+
+📊 Table_2_Movitel_Only.csv
+   Data rows: 93
+   Description: 2. Chamadas Movitel + Dados + SMS Todas Redes
+
+📊 Table_3_All_Networks_International.csv
+   Data rows: 70
+   Description: 3. Chamadas Todas Redes + Dados + SMS Todas Redes + Minutos internacionas + Dados Roaming
+
+📊 Table_4_Movitel_International.csv
+   Data rows: 227
+   Description: 4. Chamadas Movitel + Dados + SMS Todas Redes + Minutos internacionas + Dados Roaming
+
+📊 Table_Unlimited_All_Networks.csv
+   Data rows: 7
+   Description: 2. Chamadas Todas redes Ilimitadas + Dados + SMS Todas redes Ilimitadas

@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+
+metadata:
+  name: gtalk-signaling
+  namespace: gtalk
+
+spec:
+  selector:
+    app: gtalk-signaling
+
+  ports:
+    - port: 4443
+      targetPort: 4443
+
+  type: ClusterIP

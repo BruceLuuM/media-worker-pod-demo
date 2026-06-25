@@ -1,0 +1,63 @@
+apiVersion: v1
+kind: ConfigMap
+
+metadata:
+  name: gtalk-signaling-config
+  namespace: gtalk
+
+data:
+  NODE_ENV: "minh"
+  PORT: "4443"
+  ENV: "local"
+  DOMAIN: "110.35.78.52"
+  PROTOO_LISTEN_PORT: "4443"
+  MEDIASOUP_LISTEN_IP: "0.0.0.0"
+  MEDIASOUP_ANNOUNCED_IP: "0.0.0.0"
+  MEDIASOUP_MIN_PORT: "40020"
+  MEDIASOUP_MAX_PORT: "49000"
+  MEDIASOUP_LISTEN_PORT: "40002"
+
+  # UPDATED LOCAL SERVICES
+  REDIS_URL: "redis://host.docker.internal:6379"
+  KAFKA_BROKER_URL: "kafka.messaging.svc.cluster.local:9092"
+  BROKERS: "kafka.messaging.svc.cluster.local:9092"
+
+  DB_HOST: "host.docker.internal"
+  DB_PORT: "3306"
+  DB_USERNAME: "root"
+  DB_NAME: "ptt"
+
+  PTT_HOST: "host.docker.internal"
+  PTT_PORT: "3306"
+  PTT_USER: "root"
+  PTT_DATABASE: "ptt"
+
+  PG_HOST: "host.docker.internal"
+  PG_PORT: "5432"
+  PG_USER: "root"
+  PG_DATABASE: "gisdb"
+
+  # RETAINED EXISTING EXTERNAL CONFIGS
+  MINIO_ENDPOINT: "10.10.239.39"
+  MINIO_PORT: "9000"
+  MINIO_ACCESS_KEY: "gtalkadmin"
+  MINIO_USE_SSL: "false"
+  MINIO_BUCKET_NAME: "gtalk"
+  GENERAL_WS_IP: "10.10.239.8"
+  GENERAL_WS_PORT: "40001"
+  API_URL: "http://10.10.238.231:8800"
+  MEDIASOUP_SERVER: "prod1"
+  WORKER_MAX_PEERS: "200"
+  MACHINE_CPU_THRESHOLD: "0.80"
+  MACHINE_MEM_THRESHOLD: "0.85"
+  MACHINE_LOAD_THRESHOLD: "0.90"
+  MACHINE_SAMPLE_INTERVAL_MS: "12000"
+  MACHINE_ROLLING_SAMPLES: "25"
+  WORKER_CPU_THRESHOLD: "0.70"
+  WORKER_SAMPLE_INTERVAL_MS: "12000"
+  WORKER_ROLLING_SAMPLES: "25"
+  HTTPS_CERT_FULLCHAIN: "/app/certs/fullchain.pem"
+  HTTPS_CERT_PRIVKEY: "/app/certs/privkey.pem"
+  UWS_SSL_KEY: "/app/certs/privkey.pem"
+  UWS_SSL_CERT: "/app/certs/fullchain.pem"
+  JWT_PUBLIC_KEY_FILE: "/app/certs/jwt_pub.pem"
